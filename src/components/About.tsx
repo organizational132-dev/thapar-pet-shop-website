@@ -4,28 +4,31 @@ const About = () => {
   const features = [
     {
       icon: Heart,
-      title: "Passionate About Pets",
-      description: "We treat every pet like family and provide personalized care recommendations.",
+      title: "Certified Dog Behaviorist",
+      description:
+        "Professional dog behaviorist focused on understanding, correcting, and improving your dog’s behavior.",
     },
     {
       icon: Award,
-      title: "Trusted Quality",
-      description: "Only the best brands and products that meet our high standards.",
+      title: "Expert Dog Training",
+      description:
+        "Personalized dog training programs built on proven techniques for obedience, discipline, and confidence.",
     },
     {
       icon: Users,
-      title: "Community Focused",
-      description: "Proudly serving Patiala pet lovers with dedicated local support.",
+      title: "Trusted by Pet Parents",
+      description:
+        "Helping Patiala’s dog owners build a healthy, respectful bond with their dogs for years.",
     },
   ];
 
   const highlights = [
-    "Wide range of premium pet food",
-    "Expert pet care advice",
-    "Convenient in-store pickup",
-    "Friendly & knowledgeable staff",
-    "Competitive pricing",
-    "10+ years of experience",
+    "Professional dog training programs",
+    "Certified dog behaviorist consultation",
+    "Behavior correction & obedience training",
+    "Puppy training & socialization",
+    "Premium pet food & accessories",
+    "10+ years of hands-on experience",
   ];
 
   return (
@@ -37,11 +40,12 @@ const About = () => {
             About Us
           </span>
           <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mt-2 mb-4">
-            More Than Just a Pet Shop
+            Experts in Dog Training & Behavior
           </h2>
           <p className="text-muted-foreground text-lg">
-            At Thapar Pet Shop, we believe every pet deserves the best. Located in the heart of Patiala, 
-            we've been your neighborhood's trusted pet care destination for over a decade.
+            At Thapar Pet Shop, dog training and behavior correction are at the heart of what we do.
+            Based in Patiala, we specialize in helping dogs develop good behavior, obedience, and
+            confidence — while also offering quality pet products to support their overall well-being.
           </p>
         </div>
 
@@ -74,8 +78,8 @@ const About = () => {
                 Why Choose Thapar Pet Shop?
               </h3>
               <p className="text-muted-foreground mb-6">
-                With a 4.4-star rating from 476+ happy customers, we're committed to providing 
-                exceptional service and quality products for your beloved pets.
+                With a 4.4-star rating from 476+ satisfied pet parents, we are known for professional
+                dog training, reliable behavior guidance, and honest pet care solutions you can trust.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {highlights.map((item) => (

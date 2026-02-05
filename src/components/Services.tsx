@@ -5,39 +5,65 @@ const Services = () => {
   const services = [
     {
       icon: Bone,
-      title: "Pet Food",
-      description: "Premium dry food, wet food, and treats for dogs and cats from top brands.",
-      items: ["Royal Canin", "Pedigree", "Whiskas", "Drools"],
+      title: "Dog Training Programs",
+      description:
+        "Professional dog training focused on obedience, discipline, and building positive behavior.",
+      items: [
+        "Basic Obedience",
+        "Advanced Training",
+        "Puppy Training",
+        "Leash Manners",
+      ],
+    },
+    {
+      icon: Package,
+      title: "Dog Behaviorist Consultation",
+      description:
+        "Expert behavior assessment and correction for common and complex dog behavior issues.",
+      items: [
+        "Behavior Analysis",
+        "Aggression Issues",
+        "Anxiety & Fear",
+        "Habit Correction",
+      ],
+    },
+    {
+      icon: ShoppingBag,
+      title: "Training Accessories",
+      description:
+        "Essential tools and accessories to support effective training and daily discipline.",
+      items: [
+        "Leashes & Collars",
+        "Training Aids",
+        "Reward Treats",
+        "Harnesses",
+      ],
     },
     {
       icon: Fish,
       title: "Fish Supplies",
-      description: "Everything for your aquatic friends including tanks, filters, and fish food.",
+      description:
+        "Complete solutions for aquarium setup, maintenance, and healthy aquatic life.",
       items: ["Aquariums", "Fish Food", "Filters", "Decorations"],
     },
     {
       icon: Bird,
       title: "Bird Supplies",
-      description: "Quality bird food, cages, and accessories for your feathered companions.",
+      description:
+        "Nutritious bird food, cages, and accessories for happy and healthy birds.",
       items: ["Bird Feed", "Cages", "Perches", "Toys"],
     },
     {
-      icon: ShoppingBag,
-      title: "Accessories",
-      description: "Collars, leashes, beds, toys, and grooming supplies for all pets.",
-      items: ["Collars & Leashes", "Beds", "Toys", "Grooming"],
-    },
-    {
-      icon: Package,
-      title: "Health & Hygiene",
-      description: "Supplements, vitamins, shampoos, and health care products.",
-      items: ["Vitamins", "Shampoos", "Dental Care", "Supplements"],
-    },
-    {
       icon: Truck,
-      title: "In-Store Pickup",
-      description: "Order ahead and pick up at your convenience. Quick and easy!",
-      items: ["Same Day Ready", "No Wait Time", "Easy Parking", "Friendly Service"],
+      title: "In-Store Support & Pickup",
+      description:
+        "Visit us for training consultations, product guidance, and quick in-store pickup.",
+      items: [
+        "Training Guidance",
+        "Same Day Pickup",
+        "Easy Parking",
+        "Friendly Support",
+      ],
     },
   ];
 
@@ -50,11 +76,11 @@ const Services = () => {
             Our Services
           </span>
           <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mt-2 mb-4">
-            Everything Your Pet Needs
+            Dog Training Comes First
           </h2>
           <p className="text-muted-foreground text-lg">
-            From premium pet food to essential accessories, we've got all your pet care needs covered 
-            under one roof.
+            We specialize in professional dog training and behavior correction,
+            supported by quality pet supplies to ensure your dog’s overall well-being.
           </p>
         </div>
 
@@ -101,13 +127,13 @@ const Services = () => {
         {/* CTA */}
         <div className="text-center mt-12">
           <p className="text-muted-foreground mb-4">
-            Can't find what you're looking for? We can special order for you!
+            Need help with dog training or behavior issues? Speak directly with our expert.
           </p>
           <a
             href="tel:+919876143761"
             className="inline-flex items-center gap-2 text-primary font-semibold hover:text-primary/80 transition-colors"
           >
-            Call us at 098761 43761 →
+            Call to Book a Training Session →
           </a>
         </div>
       </div>

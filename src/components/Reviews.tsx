@@ -3,46 +3,46 @@ import { Star, Quote } from "lucide-react";
 const Reviews = () => {
   const reviews = [
     {
-      name: "Rajesh Kumar",
+      name: "Sirat Kaur",
       rating: 5,
-      text: "Best pet shop in Patiala! They have everything my dog needs. Staff is very helpful and friendly. Highly recommended!",
-      date: "2 weeks ago",
+      text: "The training covered all the essentials like sit, stay, come, and loose-leash walking. I also received valuable tips for house training and handling common behavior issues. I highly recommend Thapar Dog Training to any pet parent looking for effective and compassionate training.",
+      date: "3 weeks ago",
       pet: "🐕",
     },
     {
-      name: "Priya Sharma",
+      name: "Harshveer Singh",
       rating: 5,
-      text: "Amazing variety of fish and aquarium supplies. The owner is very knowledgeable and gave great advice for my new tank setup.",
+      text: "Excellent dog training centre! They transformed my dog into a calm and well-behaved pet. The trainer is very knowledgeable and makes training fun. My dog genuinely enjoyed every session.",
       date: "1 month ago",
-      pet: "🐠",
+      pet: "🐕",
     },
     {
-      name: "Amit Singh",
-      rating: 4,
-      text: "Good collection of pet food brands. Prices are reasonable compared to online stores. In-store pickup is very convenient.",
-      date: "3 weeks ago",
-      pet: "🐱",
-    },
-    {
-      name: "Neha Gupta",
+      name: "Baljeet Mann",
       rating: 5,
-      text: "My parrot loves the bird food from here! Great quality products and the staff really cares about animals.",
-      date: "1 month ago",
-      pet: "🦜",
-    },
-    {
-      name: "Vikram Patel",
-      rating: 4,
-      text: "Been coming here for years. Consistent quality and service. They always stock what I need for my pets.",
+      text: "We are highly satisfied with our dog’s behavior after just 10 days of training. I am very thankful to the entire team for their dedication and effort. Worth every rupee spent.",
       date: "2 months ago",
       pet: "🐕",
     },
     {
-      name: "Sunita Kaur",
+      name: "Shwait Misri",
       rating: 5,
-      text: "Found rare dog accessories that weren't available anywhere else. Thank you Thapar Pet Shop!",
+      text: "Totally satisfied with the dog training services. I’m glad I chose this place for my pet. Thank you Rishi brother for your dedication and professional approach.",
+      date: "1 month ago",
+      pet: "🐕",
+    },
+    {
+      name: "Gurjot Brar",
+      rating: 5,
+      text: "My dog’s behavior has completely changed after training here. He now obeys commands and has become much more disciplined and confident. The experience with Mr. Rishi Thapar was excellent and absolutely worth it.",
+      date: "2 months ago",
+      pet: "🐕",
+    },
+    {
+      name: "Neha Arora",
+      rating: 4,
+      text: "Very good dog training support and honest guidance. The behavior consultation helped us understand our dog better and improve daily routines.",
       date: "3 weeks ago",
-      pet: "🐩",
+      pet: "🐶",
     },
   ];
 
@@ -58,10 +58,10 @@ const Reviews = () => {
             Customer Reviews
           </span>
           <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mt-2 mb-4">
-            What Pet Parents Say
+            Trusted Dog Training Experience
           </h2>
           <p className="text-muted-foreground text-lg">
-            Join hundreds of satisfied customers who trust us with their pet care needs.
+            Real stories from pet parents who’ve seen positive behavior changes in their dogs.
           </p>
         </div>
 
@@ -131,12 +131,12 @@ const Reviews = () => {
         {/* Google Reviews CTA */}
         <div className="text-center mt-12">
           <a
-            href="https://www.google.com/maps/place/Thapar+Pet+Shop"
+            href="https://www.google.com/maps/place/Thapar+Pet+Shop/@30.3480865,76.385756,15z/data=!4m6!3m5!1s0x3910291f461023a1:0xed357c6c0ea4c9c0!8m2!3d30.3432435!4d76.3925537!16s%2Fg%2F11p623bk35?entry=ttu&g_ep=EgoyMDI2MDEyOC4wIKXMDSoASAFQAw%3D%3D"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-primary font-semibold hover:text-primary/80 transition-colors"
           >
-            See all reviews on Google Maps →
+            See all training reviews on Google Maps →
           </a>
         </div>
       </div>

@@ -8,6 +8,7 @@ export default defineConfig(({ mode }) => ({
   server: {
     host: "::",
     port: 8080,
+    allowedHosts: ["a8ad0dc882ea.ngrok-free.app", "localhost"],
     hmr: {
       overlay: false,
     },
