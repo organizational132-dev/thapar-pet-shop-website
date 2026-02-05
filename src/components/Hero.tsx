@@ -9,7 +9,7 @@ const Hero = () => {
       <div className="absolute inset-0 z-0">
         <img
           src={heroImage}
-          alt="Thapar Pet Shop - Your trusted pet store in Patiala"
+          alt="Thapar Pet Shop - Professional Dog Training & Behaviorist in Patiala"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-foreground/80 via-foreground/60 to-foreground/30" />
@@ -26,47 +26,70 @@ const Hero = () => {
           </div>
 
           {/* Main Heading */}
-          <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-primary-foreground mb-4 animate-fade-in" style={{ animationDelay: "0.1s" }}>
-            Thapar Pet Shop
+          <h1
+            className="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-primary-foreground mb-4 animate-fade-in"
+            style={{ animationDelay: "0.1s" }}
+          >
+            Professional Dog Training & Behaviorist
           </h1>
 
           {/* Tagline */}
-          <p className="text-xl md:text-2xl text-primary-foreground/90 mb-6 animate-fade-in font-medium" style={{ animationDelay: "0.2s" }}>
-            Your Trusted Pet Care Partner in Patiala 🐾
+          <p
+            className="text-xl md:text-2xl text-primary-foreground/90 mb-6 animate-fade-in font-medium"
+            style={{ animationDelay: "0.2s" }}
+          >
+            Helping Dogs Develop Discipline, Confidence & Balanced Behavior 🐕
           </p>
 
           {/* Description */}
-          <p className="text-primary-foreground/80 text-lg mb-8 max-w-lg animate-fade-in" style={{ animationDelay: "0.3s" }}>
-            Quality pet food, accessories, and supplies for your furry friends. 
-            Serving Patiala with love and care for over a decade.
+          <p
+            className="text-primary-foreground/80 text-lg mb-8 max-w-lg animate-fade-in"
+            style={{ animationDelay: "0.3s" }}
+          >
+            At Thapar Pet Shop, dog training and behavior correction come first.
+            From obedience training to behavior issues, we help pet parents build
+            a healthy bond with their dogs — supported by quality pet food and supplies.
           </p>
 
           {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row gap-4 mb-8 animate-fade-in" style={{ animationDelay: "0.4s" }}>
+          <div
+            className="flex flex-col sm:flex-row gap-4 mb-8 animate-fade-in"
+            style={{ animationDelay: "0.4s" }}
+          >
             <Button
               size="lg"
               className="gap-2 bg-accent hover:bg-accent/90 text-accent-foreground text-lg px-8 btn-bounce shadow-elevated"
               onClick={() => window.open("tel:+919876143761")}
             >
               <Phone className="w-5 h-5" />
-              Call Now: 098761 43761
+              Book Training Session
             </Button>
             <Button
               variant="outline"
               size="lg"
               className="gap-2 bg-card/90 hover:bg-card text-foreground border-none text-lg px-8 btn-bounce shadow-card"
-              onClick={() => window.open("https://maps.google.com/?q=Thapar+Pet+Shop+Patiala", "_blank")}
+              onClick={() =>
+                window.open(
+                  "https://www.google.com/maps/place/Thapar+Pet+Shop/@30.3480865,76.385756,15z/data=!4m6!3m5!1s0x3910291f461023a1:0xed357c6c0ea4c9c0!8m2!3d30.3432435!4d76.3925537!16s%2Fg%2F11p623bk35?entry=ttu&g_ep=EgoyMDI2MDEyOC4wIKXMDSoASAFQAw%3D%3D",
+                  "_blank"
+                )
+              }
             >
               <MapPin className="w-5 h-5" />
-              Get Directions
+              Visit Training Center
             </Button>
           </div>
 
           {/* Business Hours */}
-          <div className="inline-flex items-center gap-2 text-primary-foreground/90 animate-fade-in" style={{ animationDelay: "0.5s" }}>
+          <div
+            className="inline-flex items-center gap-2 text-primary-foreground/90 animate-fade-in"
+            style={{ animationDelay: "0.5s" }}
+          >
             <Clock className="w-5 h-5" />
-            <span className="font-medium">Open Today</span>
-            <span className="text-primary-foreground/70">• Closes at 9:00 PM</span>
+            <span className="font-medium">Training Available Daily</span>
+            <span className="text-primary-foreground/70">
+              • 9:00 AM – 9:00 PM
+            </span>
           </div>
         </div>
       </div>

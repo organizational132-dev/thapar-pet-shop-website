@@ -41,7 +41,7 @@ const Contact = () => {
       icon: MapPin,
       title: "Address",
       value: "Lehal Chowk, Rajbaha Rd, near 21 No. Flyover, Baradari, Patiala, Punjab – 147001",
-      action: () => window.open("https://maps.google.com/?q=Thapar+Pet+Shop+Patiala", "_blank"),
+      action: () => window.open("https://www.google.com/maps/place/Thapar+Pet+Shop/@30.3480865,76.385756,15z/data=!4m6!3m5!1s0x3910291f461023a1:0xed357c6c0ea4c9c0!8m2!3d30.3432435!4d76.3925537!16s%2Fg%2F11p623bk35?entry=ttu&g_ep=EgoyMDI2MDEyOC4wIKXMDSoASAFQAw%3D%3D", "_blank"),
       actionLabel: "Get Directions",
     },
     {
